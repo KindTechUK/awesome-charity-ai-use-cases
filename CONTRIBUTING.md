@@ -38,6 +38,8 @@ Please add one use case per pull request. It makes each one quicker to review.
 
 Leave out any line you cannot fill in honestly. A short, true entry is better than a long one with guesses.
 
+Sharing an experience of using AI on a grant application? Use the [funding bid questions and examples](templates/funding-bid.md) to prepare your answers for the proposal form.
+
 ## What we need to know
 
 - **Who did it.** A charity, community group, social enterprise or public body, or a team working for one.
